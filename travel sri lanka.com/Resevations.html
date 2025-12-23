@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reservations</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 150vh;
+      background: linear-gradient(135deg, #71b7e6, #9b59b6);
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: white;
+      backdrop-filter: blur(10px);
+      padding: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 150;
+    }
+    nav a {
+      color: #333;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #9b59b6;
+    }
+    nav a.active {
+      color: #9b59b6;
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: url('contact-hero.jpg') center/cover no-repeat;
+      height: 105vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.4);
+    }
+    .hero h1 {
+      color:#fff;
+      font-size: 56px;
+      margin-bottom: 20px;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+    .hero-btn {
+      padding: 14px 32px;
+      background: linear-gradient(135deg, #9b59b6, #71b7e6);
+      color: #fff;
+      font-weight: bold;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .hero-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+    }
+    form {
+      max-width: 750px;
+      width: 100%;
+      background: #fff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    h1 {
+      text-align: center;
+      color: #9b59b6;
+      margin-bottom: 35px;
+      font-size: 38px;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      color: #9b59b6;
+      margin: 30px 0 20px;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    .form-group {
+      margin-bottom: 25px;
+    }
+  .row {
+      display: flex;
+      gap: 40px;
+    }
+    .row .form-group {
+      flex: 1;
+    }
+
+    label {
+      font-size: 18px;
+      font-weight: bold;
+      color: #444;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      transition: box-shadow 0.3s, border 0.3s;
+    }
+
+    input:focus, select:focus {
+      box-shadow: 0 0 10px #9b59b6;
+      border: 1px solid #9b59b6;
+      outline: none;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(135deg, #9b59b6, #71b7e6);
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.3s;
+    }
+
+    .submit-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="HOME.html">Home</a>
+    <a href="contact_us.html">Contact Us</a>
+    <a href="resevations.html" class="active">Reservations</a>
+    <a href="Tours.html" >Tours</a>
+    <a href="rent a car.html">Rent a  vehical</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Reserve a hotel in Sri Lanka</h1>
+      <p>Elevate your experience with 5 star⭐⭐⭐⭐⭐ hotels— book your Hotel in minutes.</p>
+    </div>
+  </section>
+
+  <div style="display:flex; justify-content:center; align-items:center; padding:60px;">
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="02c16416-26c1-458c-8112-e9fe9106e297">
+
+
+    <div class="row">
+      <div class="form-group">
+        <label for="first_name">First Name:</label>
+        <input type="text" id="first_name" name="first_name" placeholder="Your First Name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="last_name">Last Name:</label>
+        <input type="text" id="last_name" name="last_name" placeholder="Your Last Name" required>
+      </div>
+    </div>  
+
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="07XXXXXXXX" pattern="[0-9]{10}" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="hello@gmail.com" required>
+      </div>
+
+      <h2>Destination</h2>
+
+      <div class="form-group">
+        <label for="district">District:</label>
+        <select id="district" name="district" required>
+          <option>Colombo</option>
+          <option>Gampaha</option>
+          <option>Kalutara</option>
+          <option>Kandy</option>
+          <option>Matale</option>
+          <option>Nuwara Eliya</option>
+          <option>Uva</option>
+          <option>Matara</option>
+          <option>Hambantota</option>
+          <option>Batticaloa</option>
+          <option>Ampara</option>
+          <option>Trincomalee</option>
+          <option>Jaffna</option>
+          <option>Kilinochchi</option>
+          <option>Mannar</option>
+          <option>Mullaitivu</option>
+          <option>Vavuniya</option>
+          <option>Kurunagala</option>
+          <option>Puttalam</option>
+          <option>Anuradhapura</option>
+          <option>Polonnaruwa</option>
+          <option>Kegalle</option>
+          <option>Ratnapura</option>
+          <option>Galle</option>
+          <option>Moneragala</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city" placeholder="Colombo" required>
+      </div>
+
+      <div class="form-group">
+        <label for="adults">No. of Adults:</label>
+        <input type="number" id="adults" name="adults" min="1" required>
+      </div>
+
+      <div class="form-group">
+        <label for="children">No. of Children (under age 10):</label>
+        <input type="number" id="children" name="children" min="0" required>
+      </div>
+    
+    <div class="row">  
+      <div class="form-group">
+        <label for="check_in">Check In:</label>
+        <input type="date" id="check_in" name="check_in" required>
+      </div>
+
+      <div class="form-group">
+        <label for="check_out">Check Out:</label>
+        <input type="date" id="check_out" name="check_out" required>
+      </div>
+    </div>  
+      
+      <button type="submit" class="submit-btn">Submit Reservation</button>
+    </form>
+  </div>
+</body>
+</html>

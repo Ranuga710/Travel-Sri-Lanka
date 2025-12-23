@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us</title>
+</head>
+<body style="margin:0; min-height:130vh; background: linear-gradient(135deg,#71b7e6,#9b59b6); font-family:'Segoe UI', Arial, sans-serif;">
+
+  <!-- Navigation bar fixed at the top -->
+  <nav style="
+    display:flex;
+    justify-content:center;
+    font-family: Arial, sans-serif; 
+    padding: 15px; 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+    <a href="HOME.html" style="color: #333; text-decoration: none; margin:0 20px; font-weight:bold;">Home</a>
+    <a href="aboutus.html" style="color: #333; text-decoration: none; margin:0 20px; font-weight:bold;">About Us</a>
+    <a href="news.html" style="color: #333; text-decoration: none; margin:0 20px; font-weight:bold;">News</a>
+    <a href="contact_us.html" style="color: #e74c3c; text-decoration: underline; margin:0 20px; font-weight:bold;">Contact Us</a>
+  </nav>
+
+  <!-- Page content with padding to avoid overlap -->
+  <div style="display: flex; justify-content: center; align-items: center; padding-top:100px;">
+    <form action="https://api.web3forms.com/submit" method="POST" 
+      style="max-width:700px; width:100%; background:rgba(255,255,255,0.95); padding:40px; border-radius:20px; box-shadow:0 12px 30px rgba(0,0,0,0.25); backdrop-filter: blur(10px);">
+      
+      <input type="hidden" name="access_key" value="02c16416-26c1-458c-8112-e9fe9106e297">
+
+      <h1 style="text-align:center; color:#9b59b6; margin-bottom:30px; font-size:32px; text-shadow:0 2px 5px rgba(0,0,0,0.2);"> 🎉 Contact Us</h1>
+
+      <!-- Name -->
+      <div style="margin-bottom:20px;">
+        <label for="name" style="font-size:18px; font-weight:bold; color:#444;">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your Name" required
+        style="width:100%; padding:12px; font-size:16px; border:1px solid #ccc; border-radius:10px; transition:0.3s;"
+        onfocus="this.style.boxShadow='0 0 10px #9b59b6'; this.style.border='1px solid #9b59b6';"
+        onblur="this.style.boxShadow='none'; this.style.border='1px solid #ccc';">
+      </div>
+
+      <!-- Email -->
+      <div style="margin-bottom:20px;">
+        <label for="gmail" style="font-size:18px; font-weight:bold; color:#444;">E-mail address:</label><br>
+        <input type="email" id="gmail" name="gmail" placeholder="hello@example.com" required
+        style="width:100%; padding:12px; font-size:16px; border:1px solid #ccc; border-radius:10px; transition:0.3s;"
+        onfocus="this.style.boxShadow='0 0 10px #9b59b6'; this.style.border='1px solid #9b59b6';"
+        onblur="this.style.boxShadow='none'; this.style.border='1px solid #ccc';">
+      </div>
+
+      <!-- Message -->
+      <div style="margin-bottom:20px;">
+        <label for="message" style="font-size:18px; font-weight:bold; color:#444;">Message:</label><br>
+        <textarea id="message" name="message" placeholder="Write your message here..." required
+        style="width:100%; padding:12px; font-size:16px; border:1px solid #ccc; border-radius:10px; min-height:120px; transition:0.3s;"
+        onfocus="this.style.boxShadow='0 0 10px #9b59b6'; this.style.border='1px solid #9b59b6';"
+        onblur="this.style.boxShadow='none'; this.style.border='1px solid #ccc';"></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" 
+      style="width:100%; padding:14px; font-size:18px; font-weight:bold; letter-spacing:1px;
+             border:none; border-radius:10px; color:#fff; cursor:pointer;
+             background:linear-gradient(135deg,#71b7e6,#9b59b6); 
+             box-shadow:0 6px 15px rgba(0,0,0,0.25); transition:0.3s;"
+      onmouseover="this.style.boxShadow='0 0 20px #9b59b6'; this.style.transform='scale(1.05)';"
+      onmouseout="this.style.boxShadow='0 6px 15px rgba(0,0,0,0.25)'; this.style.transform='scale(1)';">
+        🚀 Send Message
+      </button>
+    </form>
+  </div>
+
+</body>
+</html>
